@@ -1,0 +1,118 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.14.0.0
+Copyright (C) 2015 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: mo chen, 1, LIC=9WSKC-7RVNI-Y8TFK-ZWVDQ-LF28L-12ICH
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Standard  Version: 5.14.0.0
+Toolchain Path:  E:\keil_5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.05 update 1 (build 106)
+Assembler:       Armasm.exe V5.05 update 1 (build 106)
+Linker/Locator:  ArmLink.exe V5.05 update 1 (build 106)
+Library Manager: ArmAr.exe V5.05 update 1 (build 106)
+Hex Converter:   FromElf.exe V5.05 update 1 (build 106)
+CPU DLL:         SARMCM3.DLL V5.14.0.0
+Dialog DLL:      DCM.DLL V1.13.1.0
+Target DLL:      UL2CM3.DLL V1.155.0.0
+Dialog DLL:      TCM.DLL V1.14.4.0
+ 
+<h2>Project:</h2>
+E:\桌面路径\feixinqi\老哥程序\stm32yao\demo.uvprojx
+Project File Date:  07/24/2025
+
+<h2>Output:</h2>
+Rebuild target 'Target 1'
+compiling main.c...
+uart.h(4): warning:  #1295-D: Deprecated declaration uart_init - give arg types
+  void uart_init();
+nrf.h(71): warning:  #1295-D: Deprecated declaration NRF24L01_Get_Value_Flag - give arg types
+  uint8_t NRF24L01_Get_Value_Flag();
+main.c: 2 warnings, 0 errors
+compiling adc.c...
+compiling uart.c...
+uart.c(44): warning:  #1-D: last line of file ends without a newline
+  }
+uart.c: 1 warning, 0 errors
+compiling nrf.c...
+nrf.h(71): warning:  #1295-D: Deprecated declaration NRF24L01_Get_Value_Flag - give arg types
+  uint8_t NRF24L01_Get_Value_Flag();
+nrf.c: 1 warning, 0 errors
+compiling delay.c...
+compiling misc.c...
+compiling stm32f10x_adc.c...
+compiling stm32f10x_gpio.c...
+compiling stm32f10x_rcc.c...
+compiling stm32f10x_usart.c...
+assembling startup_stm32f10x_md.s...
+compiling system_stm32f10x.c...
+linking...
+Program Size: Code=3712 RO-data=288 RW-data=40 ZI-data=1632  
+FromELF: creating hex file...
+".\Objects\demo.axf" - 0 Error(s), 4 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.4.5.0.pack
+                ARM::CMSIS:CORE:4.3.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 4.3.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.3.0.pack
+                Keil::Device:StdPeriph Drivers:USART:3.5.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+   * Component: USART Version: 3.5.0
+   * Component: Framework Version: 3.5.1
+   * Component: GPIO Version: 3.5.0
+   * Component: RCC Version: 3.5.0
+   * Component: Startup Version: 1.0.0
+   * Component: ADC Version: 3.5.0
+
+<h2>Collection of Component include folders:</h2>
+  E:\桌面路径\feixinqi\老哥程序\stm32yao\RTE
+  E:\桌面路径\feixinqi\老哥程序\stm32yao\RTE\Device\STM32F103C8
+  E:\keil_5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include
+  E:\keil_5\ARM\PACK\Keil\STM32F1xx_DFP\2.3.0
+  E:\keil_5\ARM\PACK\Keil\STM32F1xx_DFP\2.3.0\Device\Include
+  E:\keil_5\ARM\PACK\Keil\STM32F1xx_DFP\2.3.0\Device\StdPeriph_Driver\inc
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:4.3.0
+
+   * Component: Keil::Device:StdPeriph Drivers:USART:3.5.0
+      Source file:   Device\StdPeriph_Driver\src\stm32f10x_usart.c
+      Include file:  Device\StdPeriph_Driver\inc\stm32f10x_usart.h
+
+   * Component: Keil::Device:StdPeriph Drivers:Framework:3.5.1
+      Source file:   Device\StdPeriph_Driver\src\misc.c
+      Include file:  Device\StdPeriph_Driver\templates\stm32f10x_it.h
+      Source file:   Device\StdPeriph_Driver\templates\stm32f10x_it.c
+      Include file:  Device\StdPeriph_Driver\inc\misc.h
+      Source file:   Device\StdPeriph_Driver\templates\stm32f10x_conf.h
+
+   * Component: Keil::Device:StdPeriph Drivers:GPIO:3.5.0
+      Source file:   Device\StdPeriph_Driver\src\stm32f10x_gpio.c
+      Include file:  Device\StdPeriph_Driver\inc\stm32f10x_gpio.h
+
+   * Component: Keil::Device:StdPeriph Drivers:RCC:3.5.0
+      Include file:  Device\StdPeriph_Driver\inc\stm32f10x_rcc.h
+      Source file:   Device\StdPeriph_Driver\src\stm32f10x_rcc.c
+
+   * Component: Keil::Device:Startup:1.0.0
+      Source file:   Device\Source\system_stm32f10x.c
+      Source file:   Device\Source\ARM\startup_stm32f10x_md.s
+      Source file:   Device\Source\ARM\STM32F1xx_OPT.s
+      Include file:  RTE_Driver\Config\RTE_Device.h
+
+   * Component: Keil::Device:StdPeriph Drivers:ADC:3.5.0
+      Include file:  Device\StdPeriph_Driver\inc\stm32f10x_adc.h
+      Source file:   Device\StdPeriph_Driver\src\stm32f10x_adc.c
+</pre>
+</body>
+</html>
